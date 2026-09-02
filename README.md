@@ -1,26 +1,12 @@
-# NYOTA Full Interactive HTML Prototype
+# Nyota AI Platform — Branded Interactive Prototype
 
-Updated prototype with interaction coverage for all buttons and major workflow actions.
+This version updates the interactive prototype with:
 
-## Open
-Open `index.html` directly in Chrome, Edge, Firefox, or Safari. No build step or server is required.
+- The Annual International Nyota Hockey Festival 2026 logo
+- Poster-inspired dark navy / hot pink / bright blue visual identity
+- 13 confirmed Ladies teams and 18 confirmed Men teams from the supplied 2026 posters
+- Filterable Teams & Clubs page
+- Updated Teams & Registration command view using the same confirmed team seed data
+- 24–25 October 2026 event date references
 
-## Major interactive workflows
-- Team registration dialog with validation fields
-- Incident logging and triage form
-- Competition rules and qualification scenario explorer
-- Player search and squad views
-- Match alerts, calendar export, fixture print/PDF workflow
-- Stream schedule and simulated picture-in-picture player
-- Festival map, medical station, screening schedule, health information
-- Sponsor profiles and activations
-- Shift handover, competition validation, CSV import, accreditation print/reprint
-- Fixture validation, match sheet, scoring suspension/pause controls, audit log
-- Officials, operations checklist/notes, incident policy, sponsor inventory
-- Communications templates, AI improve action, notices, reports
-- AI model settings, knowledge sources and runbook
-- Analytics methodology, awards framework/panel, content generation
-- Alert rules/scans, sponsor date range/reporting, archive import/edition views
-- Optimizer comparison and send-to-Fixture-Builder action
-
-All prototype-only actions are simulated locally. Production versions will bind these UI workflows to RBAC-protected APIs, PostgreSQL, realtime events, AI services, and audit logs.
+Open `index.html` directly in a browser. The standalone HTML already embeds the official logo, while `nyota-2026-logo.png` is included separately for the next framework-based implementation.
